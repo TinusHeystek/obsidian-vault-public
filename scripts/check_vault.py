@@ -77,7 +77,7 @@ def validate(root, visibility):
             candidates = [(path.parent / parsed.path).resolve()]
         else:
             candidates = [(root / target).resolve()]
-            if not Path(target).suffix:
+            if not target.lower().endswith(".md"):
                 candidates.append((root / (target + ".md")).resolve())
         if any(not candidate.is_relative_to(root) for candidate in candidates):
             fail(path, f"link leaves the vault: {target}")
@@ -88,7 +88,11 @@ def validate(root, visibility):
         if len(matches) != 1:
             fail(path, f"{'ambiguous' if matches else 'broken'} link: {target}")
             return None
-        return matches[0]
+        resolved = matches[0].resolve()
+        if not resolved.is_relative_to(root):
+            fail(path, f"link leaves the vault: {target}")
+            return None
+        return resolved
 
     for path in sorted(notes):
         try:

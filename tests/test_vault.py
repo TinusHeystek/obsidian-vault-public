@@ -51,6 +51,11 @@ class VaultTests(unittest.TestCase):
         self.write("index.md", self.note("Home", "```\n[[Missing]]\n```"))
         self.assertEqual([], validate(self.root, "public"))
 
+    def test_vault_relative_note_names_can_contain_dots_and_spaces(self):
+        self.write("Concepts/API 1.2.md", self.note("API 1.2", "[[Sources/Video#Original|Source]]"))
+        self.write("index.md", self.note("Home", "[[Concepts/API 1.2|Versioned note]]"))
+        self.assertEqual([], validate(self.root, "public"))
+
 
 if __name__ == "__main__":
     unittest.main()
