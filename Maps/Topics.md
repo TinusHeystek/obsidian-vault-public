@@ -9,7 +9,7 @@ publish: true
 
 # Topics
 
-Reviewed concepts and their original sources will be linked here as the public
-knowledge base grows.
+- [[Maps/Software Engineering|Software engineering]]
+- [[Maps/Sources|Original sources and citations]]
 
 [[index|Home]]

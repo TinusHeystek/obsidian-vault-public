@@ -14,6 +14,7 @@ A growing collection of connected ideas, source-backed notes, and practical
 learning. New material is reviewed before it is added to this public vault.
 
 Notes use Obsidian Markdown, wikilinks, properties, and source citations.
-There are no research articles published here yet.
+Start with [[Maps/Software Engineering|Software engineering]] for concepts on
+AI-assisted development, software design, testing, and delivery.
 
 [[Maps/Topics|Browse topics]]
