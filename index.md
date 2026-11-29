@@ -21,3 +21,6 @@ AI-assisted development, software design, testing, and delivery.
 
 Explore [[Maps/Matt Pocock Skills|Matt Pocock's skill catalog]] and
 [[Maps/Learning and Knowledge Work|learning and knowledge-work ideas]].
+
+Compare [[Maps/Kun Chen AI Engineering|Kun Chen's Firstmate, no-mistakes, and Lavish]]
+and their related video demonstrations.
