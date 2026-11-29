@@ -18,6 +18,7 @@ publish: true
 
 - [[Maps/Kun Chen AI Engineering|Kun Chen AI engineering comparison]]
 - [[Sources/Repositories/Kun Chen/firstmate|Firstmate]]
+- [[Sources/Repositories/Kun Chen/treehouse|Treehouse]]
 - [[Sources/Repositories/Kun Chen/no-mistakes|no-mistakes]]
 - [[Sources/Repositories/Kun Chen/lavish-axi|Lavish AXI]]
 
