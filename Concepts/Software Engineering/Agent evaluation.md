@@ -40,6 +40,21 @@ Start with the behavior a customization is intended to change. Check normal
 operation and a few meaningful failure cases, recording environmental
 assumptions and distinguishing deterministic checks from subjective judgments.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/code-review]] makes two judgments separately:
+conformance to local standards and fidelity to the originating specification.
+Its [pinned procedure](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/code-review/SKILL.md)
+requires findings to cite a rule, named smell and hunk, or requirement. This
+makes a judgment inspectable but does not independently verify it. Fresh
+review contexts are not equivalent to independent experimental evidence.
+
+[[Sources/Skills/Matt Pocock/research]] similarly requires claim-level primary
+source citations, but its
+[core](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/research/SKILL.md)
+has no source allowlist, verification pass, or stopping criterion. Evaluate
+the resulting artifact and bounds, not only whether the agent followed a ritual.
+
 ## Connections
 
 - **Broader:** [[Maps/AI-assisted Development|AI-assisted development]]

@@ -38,6 +38,21 @@ For each recurring failure, identify the cheapest durable prevention:
 wire up an existing check, add a focused regression case, repair tool discovery,
 or clarify a genuinely ambiguous rule. Keep the feedback fast enough to use.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/retro]]'s
+[later pinned process](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/retro/SKILL.md)
+starts from the actual session record and checks the existing lint/check/CI
+entry points before proposing new enforcement. A silently disconnected or
+broken check is a repair target, not a reason to duplicate the rule.
+Mechanical violations become deterministic checks; genuine judgments remain
+review standards. Proposed changes are not automatically installed.
+
+[[Concepts/Software Engineering/Systematic debugging]] supplies a tighter local
+loop: demonstrate the original failure, test predictions, and rerun the original
+scenario after a fix. Neither feedback pattern makes uncovered failures impossible.
+Retrospectives over one run can overfit, so verify and later prune their guardrails.
+
 ## Connections
 
 - **Broader:** [[Maps/AI-assisted Development|AI-assisted development]]

@@ -39,6 +39,22 @@ Choose a meaningful input and required observable result. Verify that a plausibl
 bug would fail the test and that an equivalent internal implementation could
 still pass it. Avoid adding tests that only restate constants or trivial accessors.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/tdd]]'s
+[test examples](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/tdd/tests.md)
+add a second failure mode beyond implementation coupling: an assertion can be
+tautological when its expected value repeats the production calculation.
+Use an independent worked result or requirement as the oracle.
+
+Its [mocking guidance](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/tdd/mocking.md)
+places substitutes at system boundaries and prefers operation-specific injected
+interfaces. These are source recommendations, not a universal ban on isolated
+unit tests. Tests should reach the actual failure pattern: a single-caller
+unit case cannot protect a bug caused by multiple callers merely because it
+passes. See [[Concepts/Software Engineering/Test-driven development]] and
+[[Concepts/Software Engineering/Systematic debugging]].
+
 ## Connections
 
 - **Broader:** [[Maps/Software Design|Software design]]

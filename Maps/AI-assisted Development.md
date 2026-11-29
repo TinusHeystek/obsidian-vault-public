@@ -18,6 +18,8 @@ publish: true
 - **Narrower:** [[Concepts/Software Engineering/Agent feedback loops|Agent feedback loops]]
 - **Narrower:** [[Concepts/Software Engineering/Risk-based review|Risk-based review]]
 - **Narrower:** [[Concepts/Software Engineering/Agent evaluation|Agent evaluation]]
+- **Source collection:** [[Maps/Matt Pocock Skills|Matt Pocock's current skills and supporting context]]
+- **Narrower:** [[Maps/Agent Design|Agent design and knowledge-preserving workflows]]
 
 ## Workflow synthesis
 

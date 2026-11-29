@@ -39,6 +39,21 @@ Have the agent help establish and repair delivery automation rather than
 repeatedly performing manual releases. Reuse the project's existing pipeline
 and retain approval gates appropriate to the release risk.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/to-tickets]] describes an
+[expand-contract exception](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/to-tickets/SKILL.md)
+for wide refactors: add compatibility, migrate bounded caller batches, then
+remove the old form after every migration. If batches cannot remain green
+independently, explicitly concentrate that promise at integration verification
+rather than pretending each ticket is releasable.
+
+[[Sources/Skills/Matt Pocock/wizard]] covers a different boundary:
+[human-only setup](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/wizard/SKILL.md)
+can be encoded as stages with value destinations and confirmations. The generated
+script can change dotenv files and remote CI secrets/variables. Static validation
+does not authorize those mutations or prove a migration reversible.
+
 ## Connections
 
 - **Broader:** [[Maps/Software Engineering|Software engineering]]

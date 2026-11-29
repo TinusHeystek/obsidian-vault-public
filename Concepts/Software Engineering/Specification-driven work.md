@@ -42,6 +42,31 @@ Reuse a project's existing planning method. Scale the documentation to the
 change; do not make formal specifications or multiple agents prerequisites
 for every small fix.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/to-spec]] now
+[synthesizes existing decisions without another interview](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/to-spec/SKILL.md),
+while retaining a specific checkpoint to agree test seams. Its parent
+`ready-for-agent` label can inadvertently queue a whole spec for implementation.
+
+[[Sources/Skills/Matt Pocock/to-tickets]] cuts
+[demoable vertical slices with real blocking edges](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/to-tickets/SKILL.md).
+Parentage is optional, not invented when the input is just a conversation.
+Wide refactors may need expand-contract instead of independently green slices.
+The frontier is readiness, not list order.
+
+[[Sources/Skills/Matt Pocock/implement-spec]] integrates that graph, but remote
+issue closure can lag merged work. [[Sources/Skills/Matt Pocock/implement]]
+commits on the current branch without specifying ticket closure. Coordination
+must account for actual completion rather than infer it from a successful run.
+
+**Historical context:** the pinned
+[merge-conflict page](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/docs/engineering/resolving-merge-conflicts.md)
+is explicitly archived, not a twenty-first engineering skill. Its reusable
+principle is to recover both sides' intent from commits/issues and validate
+the integrated behavior. Its former “always finish, never abort” prescription
+is not permission to force a merge that should not happen.
+
 ## Connections
 
 - **Broader:** [[Maps/AI-assisted Development|AI-assisted development]]

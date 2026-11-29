@@ -44,6 +44,21 @@ Require evidence of the outcome and inspect high-impact paths carefully.
 Deleting data or notifying customers can be difficult to reverse even when
 the corresponding code change is tiny.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/code-review]]'s
+[later pinned procedure](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/code-review/SKILL.md)
+keeps standards and specification findings separate. Repository standards
+override its built-in smell heuristics, which remain judgment calls.
+Its merge-base-to-HEAD comparison excludes staged and working-tree changes:
+check what the reviewer actually inspected before accepting the review.
+
+[[Sources/Skills/Matt Pocock/pr]] asks for
+[before/after evidence and a reversibility claim](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/pr/SKILL.md).
+Challenge an author's optimistic door classification; reverting Git cannot
+unsend mail or restore deleted production data. The format is not publication
+authorization, and evidence can itself disclose sensitive material.
+
 ## Connections
 
 - **Broader:** [[Maps/AI-assisted Development|AI-assisted development]]

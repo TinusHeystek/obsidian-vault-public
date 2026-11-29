@@ -40,6 +40,20 @@ When accepting a change, ask both "does this work now?" and "does this make the
 next change easier or harder?" Prefer a small durable improvement over
 unnecessary architecture or speculative abstraction.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/improve-codebase-architecture]] adds a
+[change-frequency filter](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/improve-codebase-architecture/SKILL.md):
+prefer architectural improvements where future work is likely to benefit,
+using a named concern or actual Git hotspots rather than indiscriminate cleanup.
+The survey presents options before designing a selected interface.
+
+[[Sources/Skills/Matt Pocock/retro]] complements that structural view with
+[environment-focused proposals](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/retro/SKILL.md)
+grounded in session evidence. Strategy can therefore be a small repair to
+feedback or discoverability, not necessarily a refactor. Neither procedure
+demonstrates that every proposed improvement repays its cost.
+
 ## Connections
 
 - **Broader:** [[Maps/AI-assisted Development|AI-assisted development]]
