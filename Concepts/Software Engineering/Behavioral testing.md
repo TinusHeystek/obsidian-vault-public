@@ -1,0 +1,48 @@
+---
+title: Behavioral testing
+aliases:
+- behavior-focused-tests
+- test-public-contracts
+tags:
+- software-engineering
+- software-design
+- testing
+visibility: public
+publish: true
+updated: 2026-11-29
+---
+
+# Behavioral testing
+
+## Core idea
+
+Test observable behavior through a meaningful interface, rather than merely
+repeating implementation details. Useful tests can survive internal refactoring
+while still failing when a required outcome breaks.
+
+## Evidence and limits
+
+- The [[Sources/Videos/mU8WKII1gpk|Pocock interview]] at
+  [55:15](https://www.youtube.com/watch?v=mU8WKII1gpk&t=3315s) contrasts
+  superficial implementation-mirroring tests with tests through a module boundary.
+- His [architecture article](https://www.aihero.dev/how-to-make-codebases-ai-agents-love)
+  similarly connects public interfaces, behavioral tests, and replaceable internals.
+- **Research qualification:** This is a test-design principle, not a demand to
+  replace every unit test with an end-to-end test. Check size, speed, failure
+  diagnosis, and risk together.
+- Passing tests cover only their asserted behavior and conditions; they do not
+  establish complete correctness or security.
+
+## Practical use
+
+Choose a meaningful input and required observable result. Verify that a plausible
+bug would fail the test and that an equivalent internal implementation could
+still pass it. Avoid adding tests that only restate constants or trivial accessors.
+
+## Connections
+
+- **Broader:** [[Maps/Software Design|Software design]]
+- **Related:** [[Concepts/Software Engineering/Deep modules|Deep modules]]
+- **Related:** [[Concepts/Software Engineering/Agent feedback loops|Agent feedback loops]]
+- **Related:** [[Concepts/Software Engineering/Risk-based review|Risk-based review]]
+- **Related:** [[Concepts/Software Engineering/Agent evaluation|Agent evaluation]]
