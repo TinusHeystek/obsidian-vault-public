@@ -1,0 +1,38 @@
+name: Validate and publish public vault
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python scripts/check_vault.py --visibility public
+  publish:
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Dispatch the exact approved content commit
+        env:
+          GH_TOKEN: ${{ secrets.QUARTZ_PUBLISH_TOKEN }}
+          VAULT_SHA: ${{ github.sha }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::error::Set QUARTZ_PUBLISH_TOKEN with Actions write access to TinusHeystek/knowledge-graph."
+            exit 1
+          fi
+          gh api --method POST repos/TinusHeystek/knowledge-graph/actions/workflows/deploy.yml/dispatches \
+            -f ref=main -f "inputs[vault_sha]=$VAULT_SHA"
