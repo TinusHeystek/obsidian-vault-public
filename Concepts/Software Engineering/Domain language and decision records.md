@@ -41,6 +41,23 @@ When several names describe the same thing, agree on the concept before
 renaming code. Record expensive-to-reverse decisions and their rationale,
 without turning every minor choice into an ADR.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/domain-modeling]] distinguishes active concept
+refinement from passively reading the glossary. Its
+[glossary format](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md)
+keeps definitions short, names rejected synonyms, and excludes implementation
+detail. A context map is justified by distinct domains, not by bloated prose.
+
+Its [ADR format](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/domain-modeling/ADR-FORMAT.md)
+requires all three: costly reversal, surprising rationale, and a real trade-off.
+An ADR can be a short context-choice-reason paragraph. This deliberately does
+not capture every settled behavior. [[Sources/Skills/Matt Pocock/grill-with-docs]]
+therefore leaves important answers in the conversation for later specification
+synthesis; a glossary is not a substitute for acceptance criteria.
+These are this source's conventions, not authority to replace established
+project documentation formats.
+
 ## Connections
 
 - **Broader:** [[Maps/Software Design|Software design]]

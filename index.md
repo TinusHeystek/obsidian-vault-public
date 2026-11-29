@@ -18,3 +18,6 @@ Start with [[Maps/Software Engineering|Software engineering]] for concepts on
 AI-assisted development, software design, testing, and delivery.
 
 [[Maps/Topics|Browse topics]]
+
+Explore [[Maps/Matt Pocock Skills|Matt Pocock's skill catalog]] and
+[[Maps/Learning and Knowledge Work|learning and knowledge-work ideas]].

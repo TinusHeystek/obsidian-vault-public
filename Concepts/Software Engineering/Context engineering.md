@@ -40,6 +40,22 @@ Keep tasks bounded, retrieve relevant files rather than entire repositories,
 and preserve decisions in linked artifacts for later sessions. Improve code
 navigability before assuming repository size alone is the problem.
 
+## Pinned skill evidence
+
+[[Sources/Skills/Matt Pocock/ask-matt]]'s
+[phase-boundary reference](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/ask-matt/PHASE-BOUNDARIES.md)
+distinguishes keeping primary conversation context from lossy summaries.
+Its ordered heuristic first asks whether to continue, then whether context is
+irrelevant, whether work must travel, whether a bounded task can run separately,
+and finally whether compaction is appropriate. Its approximate token threshold
+is a preference, not a portable model limit.
+
+[[Sources/Skills/Matt Pocock/implement-spec]] uses
+[context pointers](https://github.com/mattpocock/skills/blob/255351f0a1d3a3a1b6fcf87200c1110f5e8c5777/skills/engineering/implement-spec/SKILL.md)
+to specs, tickets, shared research, and prior commits rather than duplicating
+everything in every prompt. Pointers help only if targets remain accessible,
+complete, and current; branch deletion can break preserved research evidence.
+
 ## Connections
 
 - **Broader:** [[Maps/AI-assisted Development|AI-assisted development]]

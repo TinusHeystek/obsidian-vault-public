@@ -152,6 +152,7 @@ career predictions remain unverified. Full transcripts are not published here.
 
 ## Navigation
 
+- [[Sources/Collections/Matt Pocock Skills|Separate research into the complete current skill collection]]
 - [[Maps/Sources|Source library]]
 - [[Maps/AI-assisted Development|AI-assisted development]]
 - [[Maps/Software Engineering|Software engineering]]
