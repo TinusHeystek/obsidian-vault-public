@@ -20,6 +20,7 @@ publish: true
 - **Narrower:** [[Concepts/Software Engineering/Agent evaluation|Agent evaluation]]
 - **Source collection:** [[Maps/Matt Pocock Skills|Matt Pocock's current skills and supporting context]]
 - **Narrower:** [[Maps/Agent Design|Agent design and knowledge-preserving workflows]]
+- **Related:** [[Maps/Kun Chen AI Engineering|Kun Chen's orchestration, delivery gates, and interactive artifacts]]
 
 ## Workflow synthesis
 
