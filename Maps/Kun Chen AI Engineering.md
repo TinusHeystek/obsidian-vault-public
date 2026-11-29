@@ -11,20 +11,21 @@ publish: true
 
 # Kun Chen AI engineering
 
-Research into the three requested repositories and related videos, accessed
+Research into the requested repositories and related videos, accessed
 2026-11-29. Nothing here installs the tools or grants them permission to operate.
 
-## Three different layers
+## Complementary layers
 
 | Project | Role | Research record |
 | --- | --- | --- |
 | Firstmate | Coordinate work through a primary agent and other workers. | [[Sources/Repositories/Kun Chen/firstmate\|Pinned source and platform details]] |
+| Treehouse | Lease and recycle isolated Git worktree directories for workers. | [[Sources/Repositories/Kun Chen/treehouse\|Pinned source, Windows, and Matt Pocock compatibility]] |
 | no-mistakes | Gate a branch through review, validation, PR delivery, and CI. | [[Sources/Repositories/Kun Chen/no-mistakes\|Pinned source and operational limits]] |
 | lavish-axi | Work with interactive HTML artifacts and agent feedback. | [[Sources/Repositories/Kun Chen/lavish-axi\|Pinned source and artifact model]] |
 
-These are complementary roles, not three competing Markdown knowledge-graph
+These are complementary roles, not competing Markdown knowledge-graph
 applications. A combined workflow is a possible design, not a requirement to
-adopt all three or proof that they improve throughput.
+adopt all four or proof that they improve throughput.
 
 ## Reusable ideas
 
@@ -75,9 +76,14 @@ Windows and VS Code considerations:
   distro with multiple external tools and backend contracts. It is not a
   drop-in Copilot SDK skill. A separate, explicitly approved trial would be
   more appropriate than copying its instruction file wholesale into `.base`.
+- **Treehouse:** a Windows-documented CLI, not a Copilot skill. Its pool can
+  complement `implement-spec`, but branch-base selection, actual worker working
+  directories, lease ownership, and return/cleanup semantics need a controlled
+  integration test. The inspected source snapshot is newer than the latest release.
 
 These are workflow-fit judgments from source inspection, not tested compatibility
-or an instruction to install any project. No tool was installed or run.
+or an instruction to install any project. No tool was installed or run for this
+research.
 
 Related knowledge:
 
