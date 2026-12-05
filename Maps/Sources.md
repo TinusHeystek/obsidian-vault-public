@@ -9,6 +9,18 @@ publish: true
 
 # Source library
 
+## Unity development
+
+- [[Sources/Unity/Unity CLI documentation|Unity CLI guide, commands, and output]]
+- [[Sources/Unity/Unity CLI release history|CLI releases and announcement]]
+- [[Sources/Unity/Unity Pipeline documentation|Unity Pipeline documentation]]
+- [[Sources/Unity/Unity agent plugins and skills|Unity agent plugins and skills]]
+- [[Sources/Unity/Unity CLI security and privacy|Unity CLI security and privacy]]
+- [[Sources/Unity/Unity Hub CLI and migration|Unity Hub CLI and migration]]
+- [[Sources/Unity/Unity Editor command line arguments|Unity Editor command-line arguments]]
+- [[Sources/Unity/Unity Gaming Services CLI|Unity Gaming Services CLI]]
+- [[Sources/Unity/MCP for Unity - CoplayDev|MCP for Unity — CoplayDev, third party]]
+
 ## Skill collections
 
 - [[Sources/Collections/Matt Pocock Skills|Matt Pocock Skills: pinned research and maintenance limits]]
