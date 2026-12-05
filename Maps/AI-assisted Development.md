@@ -12,6 +12,7 @@ publish: true
 ## Connections
 
 - **Broader:** [[Maps/Software Engineering|Software engineering]]
+- **Related:** [[Maps/Unity Agent-assisted Development|Unity CLI and agent-assisted project creation]]
 - **Narrower:** [[Concepts/Software Engineering/Strategic and tactical programming|Strategic and tactical programming]]
 - **Narrower:** [[Concepts/Software Engineering/Specification-driven work|Specification-driven work]]
 - **Narrower:** [[Concepts/Software Engineering/Context engineering|Context engineering]]
